@@ -458,7 +458,7 @@ const Relaxation = () => (
         >
           <div className="aspect-square rounded-[3rem] overflow-hidden shadow-2xl border-8 border-white">
             <img
-              src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&q=80&w=1000"
+              src="/assets/images/yoga.jpg"
               alt="Flor de Lótus"
               className="w-full h-full object-cover"
               referrerPolicy="no-referrer"
@@ -540,7 +540,7 @@ const Contact = () => (
               </div>
               <div>
                 <p className="text-sm text-stone-500 font-medium uppercase tracking-widest">WhatsApp</p>
-                <p className="text-xl font-bold text-stone-900">(19) 99999-9999</p>
+                <p className="text-xl font-bold text-stone-900">(19) 997831076</p>
               </div>
             </div>
             
@@ -556,60 +556,7 @@ const Contact = () => (
           </div>
         </div>
         
-        <div className="bg-white p-10 rounded-[2.5rem] shadow-xl shadow-rose-200/30 border border-rose-100">
-          <form className="space-y-4">
-            <div>
-              <label className="block text-sm font-semibold text-stone-700 mb-1">Nome Completo</label>
-              <input
-                type="text"
-                required
-                className="w-full px-4 py-3 rounded-xl border border-stone-200 focus:ring-2 focus:ring-rose-400 focus:border-rose-400 outline-none transition-all"
-                placeholder="Seu nome"
-              />
-            </div>
-            <div className="grid md:grid-cols-2 gap-4">
-              <div>
-                <label className="block text-sm font-semibold text-stone-700 mb-1">E-mail</label>
-                <input
-                  type="email"
-                  required
-                  className="w-full px-4 py-3 rounded-xl border border-stone-200 focus:ring-2 focus:ring-rose-400 focus:border-rose-400 outline-none transition-all"
-                  placeholder="seu@email.com"
-                />
-              </div>
-              <div>
-                <label className="block text-sm font-semibold text-stone-700 mb-1">Telefone (WhatsApp)</label>
-                <input
-                  type="tel"
-                  required
-                  className="w-full px-4 py-3 rounded-xl border border-stone-200 focus:ring-2 focus:ring-rose-400 focus:border-rose-400 outline-none transition-all"
-                  placeholder="(00) 00000-0000"
-                />
-              </div>
-            </div>
-            <div>
-              <label className="block text-sm font-semibold text-stone-700 mb-1">Aula de Interesse</label>
-              <select className="w-full px-4 py-3 rounded-xl border border-stone-200 focus:ring-2 focus:ring-rose-400 focus:border-rose-400 outline-none transition-all bg-white">
-                <option>Yoga para Iniciantes</option>
-                <option>Vinyasa Flow</option>
-                <option>Yoga Restaurativo</option>
-                <option>Aula Particular</option>
-              </select>
-            </div>
-            <div>
-              <label className="block text-sm font-semibold text-stone-700 mb-1">Mensagem Adicional</label>
-              <textarea
-                rows={3}
-                className="w-full px-4 py-3 rounded-xl border border-stone-200 focus:ring-2 focus:ring-rose-400 focus:border-rose-400 outline-none transition-all"
-                placeholder="Alguma observação ou dúvida?"
-              ></textarea>
-            </div>
-            <button type="submit" className="w-full py-4 bg-rose-500 text-white font-bold rounded-xl hover:bg-rose-600 transition-all shadow-lg shadow-rose-100">
-              Solicitar Agendamento
-            </button>
-          </form>
-        </div>
-      </div>
+          </div>
     </div>
   </section>
 );
@@ -627,10 +574,10 @@ const Footer = () => (
         © {new Date().getFullYear()} Amanda Leme Yoga. Todos os direitos reservados.
       </p>
       <div className="flex justify-center space-x-6">
-        <a href="#" className="text-stone-400 hover:text-rose-500 transition-colors">
+        <a href="https://www.instagram.com/yoga.amandaleme" className="text-stone-400 hover:text-rose-500 transition-colors">
           <Instagram className="w-6 h-6" />
         </a>
-        <a href="#" className="text-stone-400 hover:text-rose-500 transition-colors">
+        <a href="" className="text-stone-400 hover:text-rose-500 transition-colors">
           <Phone className="w-6 h-6" />
         </a>
       </div>
@@ -640,7 +587,7 @@ const Footer = () => (
 
 const FloatingWhatsApp = () => (
   <motion.a
-    href="https://wa.me/5519999999999"
+    href="https://wa.me/5519997831076"
     target="_blank"
     rel="noopener noreferrer"
     initial={{ scale: 0, opacity: 0 }}
@@ -665,8 +612,8 @@ const GaneshaHeader = () => (
     >
       <div className="w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden shadow-2xl border-4 border-white mb-6 mx-auto">
         <img
-          src="https://images.unsplash.com/photo-1567591414240-e07936306691?auto=format&fit=crop&q=80&w=800"
-          alt="Lord Ganesha"
+          src="/assets/images/2yoga.jpg"
+          alt="Amanda Leme"
           className="w-full h-full object-cover"
           referrerPolicy="no-referrer"
         />
