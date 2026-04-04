@@ -458,7 +458,7 @@ const Relaxation = () => (
         >
           <div className="aspect-square rounded-[3rem] overflow-hidden shadow-2xl border-8 border-white">
             <img
-              src="/assets/images/yoga.jpg"
+              src="/src/assets/images/yoga.jpg"
               alt="Flor de Lótus"
               className="w-full h-full object-cover"
               referrerPolicy="no-referrer"
@@ -612,7 +612,7 @@ const GaneshaHeader = () => (
     >
       <div className="w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden shadow-2xl border-4 border-white mb-6 mx-auto">
         <img
-          src="/assets/images/2yoga.jpg"
+          src="/src/assets/images/2yoga.jpg"
           alt="Amanda Leme"
           className="w-full h-full object-cover"
           referrerPolicy="no-referrer"
